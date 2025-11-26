@@ -5,6 +5,8 @@ test_files = [
     "tests/test_login.py",
     "tests/test_inventory.py",
     "tests/test_cart.py",
+    "tests/test_cart_json.py",
+    "tests/test_api_reqres.py",
 ]
 
 # Argumentos para ejecutar pruebas: archivos + reporte HTML

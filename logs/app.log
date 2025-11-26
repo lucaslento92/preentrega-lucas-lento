@@ -1,0 +1,30 @@
+19:57:21 - INFO - app_logger - Iniciando test de login con usuario: standard_user, contraseña: secret_sauce, debe_funcionar: True
+19:57:21 - INFO - app_logger - Probando un login que debe funcionar
+19:57:21 - INFO - app_logger - El login funciono correctamente y se redirigio a la pagina de inventario
+19:57:27 - INFO - app_logger - Iniciando test de login con usuario: admin, contraseña: 1234, debe_funcionar: False
+2025-11-26 20:02:33 - INFO - app_logger: - Iniciando test de login con usuario: standard_user, contraseña: secret_sauce, debe_funcionar: True
+2025-11-26 20:02:33 - INFO - app_logger: - Probando un login que debe funcionar
+2025-11-26 20:02:33 - INFO - app_logger: - El login funciono correctamente y se redirigio a la pagina de inventario
+2025-11-26 20:02:39 - INFO - app_logger: - Iniciando test de login con usuario: admin, contraseña: 1234, debe_funcionar: False
+2025-11-26 20:06:48 - INFO - app_logger: - Iniciando test de login con usuario: standard_user, contraseña: secret_sauce, debe_funcionar: True
+2025-11-26 20:06:48 - INFO - app_logger: - Probando un login que debe funcionar
+2025-11-26 20:06:48 - INFO - app_logger: - El login funciono correctamente y se redirigio a la pagina de inventario
+2025-11-26 20:06:55 - INFO - app_logger: - Iniciando test de login con usuario: admin, contraseña: 1234, debe_funcionar: False
+2025-11-26 20:07:01 - INFO - app_logger: - Iniciando test_inventory
+2025-11-26 20:07:01 - INFO - app_logger: - Verificando el título de la página de inventario
+2025-11-26 20:07:01 - INFO - app_logger: - Título verificado correctamente
+2025-11-26 20:07:01 - INFO - app_logger: - Verificando que hay productos visibles en la página de inventario
+2025-11-26 20:07:01 - INFO - app_logger: - Productos visibles verificados correctamente
+2025-11-26 20:07:01 - INFO - app_logger: - Verificando que el carrito de compras está vacío al iniciar sesión
+2025-11-26 20:07:01 - INFO - app_logger: - Carrito de compras vacío verificado correctamente
+2025-11-26 20:07:01 - INFO - app_logger: - Agregando el primer producto al carrito
+2025-11-26 20:07:01 - INFO - app_logger: - Producto agregado al carrito correctamente
+2025-11-26 20:07:01 - INFO - app_logger: - Contador del carrito verificado correctamente
+2025-11-26 20:07:24 - INFO - app_logger: - Iniciando test_cart
+2025-11-26 20:07:24 - INFO - app_logger: - Producto en el carrito verificado correctamente
+2025-11-26 20:07:46 - INFO - app_logger: - Iniciando test_cart_json
+2025-11-26 20:07:47 - INFO - app_logger: - Producto 'Sauce Labs Backpack' en el carrito verificado correctamente
+2025-11-26 20:08:10 - INFO - app_logger: - Iniciando test_cart_json
+2025-11-26 20:08:11 - INFO - app_logger: - Producto 'Sauce Labs Bike Light' en el carrito verificado correctamente
+2025-11-26 20:08:33 - INFO - app_logger: - Iniciando test_cart_json
+2025-11-26 20:08:35 - INFO - app_logger: - Producto 'Sauce Labs Bolt T-Shirt' en el carrito verificado correctamente

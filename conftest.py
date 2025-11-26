@@ -27,3 +27,11 @@ def driver():
 def login_in_driver(driver, usuario, contraseña):
     LoginPage(driver).abrir_pagina().login(usuario, contraseña)
     return driver
+
+@pytest.fixture
+def base_url():
+    return "https://reqres.in/api/users"
+
+@pytest.fixture
+def api_key():
+    return {"x-api-key": "reqres-free-v1"}

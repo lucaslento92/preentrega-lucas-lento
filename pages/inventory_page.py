@@ -30,7 +30,8 @@ class InventoryPage:
         productos = self.wait.until(EC.visibility_of_all_elements_located(self._PRODUCTS)) 
 
         primer_boton_producto = productos[0].find_element(*self._ADD_BUTTONS)
-        primer_boton_producto.click() 
+        primer_boton_producto.click()
+        return self 
 
     def agregar_producto_por_nombre(self, nombre_producto):
         productos = self.driver.find_elements(*self._PRODUCTS) 
