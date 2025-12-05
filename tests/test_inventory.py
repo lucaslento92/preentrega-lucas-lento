@@ -5,12 +5,15 @@ from selenium.webdriver.common.by import By
 import pytest
 from pages.inventory_page import InventoryPage
 from utils.logger import logger
+from pages.login_page import LoginPage
 
 @pytest.mark.parametrize("usuario, contraseña", [("standard_user", "secret_sauce")])
 def test_inventory(login_in_driver, usuario, contraseña):
     logger.info("Iniciando test_inventory")
     try:
         driver = login_in_driver
+
+        LoginPage(driver).login(usuario, contraseña)
 
         inventory_page = InventoryPage(driver)
 

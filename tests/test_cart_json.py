@@ -5,6 +5,7 @@ from pages.inventory_page import InventoryPage
 from pages.cart_page import CartPage
 from utils.lector_json import leer_datos_json
 from utils.logger import logger
+from pages.login_page import LoginPage
 
 import time
 RUTA_JSON = "datos/productos.json"
@@ -15,6 +16,9 @@ def test_cart_json(login_in_driver,usuario,contraseña,nombre_producto):
     logger.info("Iniciando test_cart_json")
     try:
         driver = login_in_driver
+
+        LoginPage(driver).login(usuario, contraseña)
+
         inventory_page = InventoryPage(driver)
 
         # Agregar al carrito el producto

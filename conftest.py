@@ -3,6 +3,12 @@ from selenium import webdriver
 from selenium.webdriver.chrome.service import Service
 from webdriver_manager.chrome import ChromeDriverManager
 from pages.login_page import LoginPage
+import pathlib
+from datetime import datetime
+import time
+
+target = pathlib.Path("reports/screenshots")
+target.mkdir(parents=True, exist_ok=True)
 
 @pytest.fixture
 def driver():
@@ -24,8 +30,8 @@ def driver():
     driver.quit()
 
 @pytest.fixture
-def login_in_driver(driver, usuario, contraseña):
-    LoginPage(driver).abrir_pagina().login(usuario, contraseña)
+def login_in_driver(driver):
+    LoginPage(driver).abrir_pagina()
     return driver
 
 @pytest.fixture
@@ -35,3 +41,15 @@ def base_url():
 @pytest.fixture
 def api_key():
     return {"x-api-key": "reqres-free-v1"}
+
+@pytest.hookimpl(hookwrapper=True)
+def pytest_runtest_makereport(item, call):
+    outcome = yield
+    report = outcome.get_result()
+    if report.when in ("setup", "call") and report.failed:
+        driver = item.funcargs.get("driver",None)
+        if driver:
+            timestamp = datetime.now().strftime("%Y-%m-%d_%H:%M:%S")
+            timestamp_unix = int(time.time())
+            file_name = target / f"{report.when}_{item.name}_{timestamp_unix}.png"
+            driver.save_screenshot(str(file_name))

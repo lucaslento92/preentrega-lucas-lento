@@ -28,3 +28,97 @@
 2025-11-26 20:08:11 - INFO - app_logger: - Producto 'Sauce Labs Bike Light' en el carrito verificado correctamente
 2025-11-26 20:08:33 - INFO - app_logger: - Iniciando test_cart_json
 2025-11-26 20:08:35 - INFO - app_logger: - Producto 'Sauce Labs Bolt T-Shirt' en el carrito verificado correctamente
+2025-11-30 10:04:11 - INFO - app_logger: - Iniciando test de login con usuario: standard_user, contraseña: secret_sauce, debe_funcionar: True
+2025-11-30 10:04:11 - INFO - app_logger: - Probando un login que debe funcionar
+2025-11-30 10:04:11 - INFO - app_logger: - El login funciono correctamente y se redirigio a la pagina de inventario
+2025-11-30 10:04:20 - INFO - app_logger: - Iniciando test de login con usuario: admin, contraseña: 1234, debe_funcionar: False
+2025-11-30 10:04:28 - INFO - app_logger: - Iniciando test_inventory
+2025-11-30 10:04:28 - INFO - app_logger: - Verificando el título de la página de inventario
+2025-11-30 10:04:28 - INFO - app_logger: - Título verificado correctamente
+2025-11-30 10:04:28 - INFO - app_logger: - Verificando que hay productos visibles en la página de inventario
+2025-11-30 10:04:28 - INFO - app_logger: - Productos visibles verificados correctamente
+2025-11-30 10:04:28 - INFO - app_logger: - Verificando que el carrito de compras está vacío al iniciar sesión
+2025-11-30 10:04:28 - INFO - app_logger: - Carrito de compras vacío verificado correctamente
+2025-11-30 10:04:28 - INFO - app_logger: - Agregando el primer producto al carrito
+2025-11-30 10:04:29 - INFO - app_logger: - Producto agregado al carrito correctamente
+2025-11-30 10:04:29 - INFO - app_logger: - Contador del carrito verificado correctamente
+2025-11-30 10:04:53 - INFO - app_logger: - Iniciando test_cart
+2025-11-30 10:04:54 - INFO - app_logger: - Producto en el carrito verificado correctamente
+2025-11-30 10:05:18 - INFO - app_logger: - Iniciando test_cart_json
+2025-11-30 10:05:20 - INFO - app_logger: - Producto 'Sauce Labs Backpack' en el carrito verificado correctamente
+2025-11-30 10:05:44 - INFO - app_logger: - Iniciando test_cart_json
+2025-11-30 10:05:46 - INFO - app_logger: - Producto 'Sauce Labs Bike Light' en el carrito verificado correctamente
+2025-11-30 10:06:10 - INFO - app_logger: - Iniciando test_cart_json
+2025-11-30 10:06:12 - INFO - app_logger: - Producto 'Sauce Labs Bolt T-Shirt' en el carrito verificado correctamente
+2025-11-30 10:06:31 - INFO - app_logger: - Iniciando prueba: Obtener todos los usuarios
+2025-11-30 10:06:31 - INFO - app_logger: - Prueba finalizada: Obtener todos los usuarios
+2025-11-30 10:06:31 - INFO - app_logger: - Usuario obtenido: {'id': 2, 'email': 'janet.weaver@reqres.in', 'first_name': 'Janet', 'last_name': 'Weaver', 'avatar': 'https://reqres.in/img/faces/2-image.jpg'}
+2025-11-30 10:06:31 - INFO - app_logger: - Iniciando prueba: Crear un nuevo usuario
+2025-11-30 10:06:32 - INFO - app_logger: - Prueba finalizada: Crear un nuevo usuario
+2025-11-30 10:06:32 - INFO - app_logger: - Usuario creado: {'name': 'Lucas', 'job': 'QA Automation', 'id': '161', 'createdAt': '2025-11-30T13:06:31.846Z'}
+2025-11-30 10:06:32 - INFO - app_logger: - Iniciando prueba: Eliminar un usuario
+2025-11-30 10:06:32 - INFO - app_logger: - Prueba finalizada: Eliminar un usuario
+2025-11-30 10:06:32 - INFO - app_logger: - Usuario con ID 2 eliminado exitosamente
+2025-12-03 20:12:39 - INFO - app_logger: - Iniciando test_cart
+2025-12-03 20:18:17 - INFO - app_logger: - Iniciando test_cart
+2025-12-03 20:25:16 - INFO - app_logger: - Iniciando test_cart
+2025-12-03 20:35:04 - INFO - app_logger: - Iniciando test_cart
+2025-12-03 20:38:24 - INFO - app_logger: - Iniciando test_cart
+2025-12-03 20:39:47 - INFO - app_logger: - Iniciando test de login con usuario: standard_user, contraseña: secret_sauce, debe_funcionar: True
+2025-12-03 20:39:47 - INFO - app_logger: - Probando un login que debe funcionar
+2025-12-03 20:39:55 - INFO - app_logger: - Iniciando test de login con usuario: admin, contraseña: 1234, debe_funcionar: False
+2025-12-03 20:40:13 - INFO - app_logger: - Iniciando test_inventory
+2025-12-03 20:40:13 - INFO - app_logger: - Verificando el título de la página de inventario
+2025-12-03 20:40:13 - INFO - app_logger: - Título verificado correctamente
+2025-12-03 20:40:13 - INFO - app_logger: - Verificando que hay productos visibles en la página de inventario
+2025-12-03 20:42:59 - INFO - app_logger: - Iniciando test de login con usuario: standard_user, contraseña: secret_sauce, debe_funcionar: True
+2025-12-03 20:42:59 - INFO - app_logger: - Probando un login que debe funcionar
+2025-12-03 20:43:07 - INFO - app_logger: - Iniciando test de login con usuario: admin, contraseña: 1234, debe_funcionar: False
+2025-12-03 20:43:24 - INFO - app_logger: - Iniciando test_inventory
+2025-12-03 20:43:24 - INFO - app_logger: - Verificando el título de la página de inventario
+2025-12-03 20:43:24 - INFO - app_logger: - Título verificado correctamente
+2025-12-03 20:43:24 - INFO - app_logger: - Verificando que hay productos visibles en la página de inventario
+2025-12-03 20:44:46 - INFO - app_logger: - Iniciando test de login con usuario: standard_user, contraseña: secret_sauce, debe_funcionar: True
+2025-12-03 20:44:46 - INFO - app_logger: - Probando un login que debe funcionar
+2025-12-03 20:44:53 - INFO - app_logger: - Iniciando test de login con usuario: admin, contraseña: 1234, debe_funcionar: False
+2025-12-03 20:45:51 - INFO - app_logger: - Iniciando test de login con usuario: standard_user, contraseña: secret_sauce, debe_funcionar: True
+2025-12-03 20:45:52 - INFO - app_logger: - Probando un login que debe funcionar
+2025-12-03 20:45:52 - INFO - app_logger: - El login funciono correctamente y se redirigio a la pagina de inventario
+2025-12-03 20:45:59 - INFO - app_logger: - Iniciando test de login con usuario: admin, contraseña: 1234, debe_funcionar: False
+2025-12-03 20:46:55 - INFO - app_logger: - Iniciando test_inventory
+2025-12-03 20:46:56 - INFO - app_logger: - Verificando el título de la página de inventario
+2025-12-03 20:46:56 - INFO - app_logger: - Título verificado correctamente
+2025-12-03 20:46:56 - INFO - app_logger: - Verificando que hay productos visibles en la página de inventario
+2025-12-03 20:46:56 - INFO - app_logger: - Productos visibles verificados correctamente
+2025-12-03 20:46:56 - INFO - app_logger: - Verificando que el carrito de compras está vacío al iniciar sesión
+2025-12-03 20:46:56 - INFO - app_logger: - Carrito de compras vacío verificado correctamente
+2025-12-03 20:46:56 - INFO - app_logger: - Agregando el primer producto al carrito
+2025-12-03 20:46:56 - INFO - app_logger: - Producto agregado al carrito correctamente
+2025-12-03 20:46:56 - INFO - app_logger: - Contador del carrito verificado correctamente
+2025-12-03 20:48:21 - INFO - app_logger: - Iniciando test de login con usuario: standard_user, contraseña: secret_sauce, debe_funcionar: True
+2025-12-03 20:48:21 - INFO - app_logger: - Probando un login que debe funcionar
+2025-12-03 20:48:21 - INFO - app_logger: - El login funciono correctamente y se redirigio a la pagina de inventario
+2025-12-03 20:48:27 - INFO - app_logger: - Iniciando test de login con usuario: admin, contraseña: 1234, debe_funcionar: False
+2025-12-03 20:48:34 - INFO - app_logger: - Iniciando test_inventory
+2025-12-03 20:48:35 - INFO - app_logger: - Verificando el título de la página de inventario
+2025-12-03 20:48:35 - INFO - app_logger: - Título verificado correctamente
+2025-12-03 20:48:35 - INFO - app_logger: - Verificando que hay productos visibles en la página de inventario
+2025-12-03 20:48:35 - INFO - app_logger: - Productos visibles verificados correctamente
+2025-12-03 20:48:35 - INFO - app_logger: - Verificando que el carrito de compras está vacío al iniciar sesión
+2025-12-03 20:48:35 - INFO - app_logger: - Carrito de compras vacío verificado correctamente
+2025-12-03 20:48:35 - INFO - app_logger: - Agregando el primer producto al carrito
+2025-12-03 20:48:35 - INFO - app_logger: - Producto agregado al carrito correctamente
+2025-12-03 20:48:35 - INFO - app_logger: - Contador del carrito verificado correctamente
+2025-12-03 20:48:58 - INFO - app_logger: - Iniciando test_cart
+2025-12-03 20:49:05 - INFO - app_logger: - Iniciando test_cart_json
+2025-12-03 20:49:07 - INFO - app_logger: - Producto 'Sauce Labs Backpack' en el carrito verificado correctamente
+2025-12-03 20:49:30 - INFO - app_logger: - Iniciando test_cart_json
+2025-12-03 20:49:32 - INFO - app_logger: - Producto 'Sauce Labs Bike Light' en el carrito verificado correctamente
+2025-12-03 20:49:55 - INFO - app_logger: - Iniciando test_cart_json
+2025-12-03 20:49:58 - INFO - app_logger: - Producto 'Sauce Labs Bolt T-Shirt' en el carrito verificado correctamente
+2025-12-03 20:50:17 - INFO - app_logger: - Iniciando prueba: Obtener todos los usuarios
+2025-12-03 20:50:17 - INFO - app_logger: - Prueba finalizada: Obtener todos los usuarios
+2025-12-03 20:50:17 - INFO - app_logger: - Usuario obtenido: {'id': 2, 'email': 'janet.weaver@reqres.in', 'first_name': 'Janet', 'last_name': 'Weaver', 'avatar': 'https://reqres.in/img/faces/2-image.jpg'}
+2025-12-03 20:50:17 - INFO - app_logger: - Iniciando prueba: Crear un nuevo usuario
+2025-12-03 20:50:17 - INFO - app_logger: - Prueba finalizada: Crear un nuevo usuario
+2025-12-03 20:50:17 - INFO - app_logger: - Iniciando prueba: Eliminar un usuario

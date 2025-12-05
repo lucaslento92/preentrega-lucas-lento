@@ -11,6 +11,8 @@ def test_login_validation(login_in_driver, usuario, contraseña, debe_funcionar)
     logger.info(f"Iniciando test de login con usuario: {usuario}, contraseña: {contraseña}, debe_funcionar: {debe_funcionar}")
     driver = login_in_driver
 
+    LoginPage(driver).login(usuario, contraseña)
+    
     if debe_funcionar == True:
         logger.info("Probando un login que debe funcionar")
         assert "/inventory.html" in driver.current_url, "No se redirigio correctamente a la url inventario"

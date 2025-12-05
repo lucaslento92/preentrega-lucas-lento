@@ -1,82 +1,62 @@
-Descripción del Proyecto:
+# Proyecto de Talento Tech
 
-Este proyecto forma parte de la pre-entrega del curso de Automatización QA, donde se aplican los conceptos aprendidos hasta la Clase 8.
-El objetivo es automatizar flujos básicos del sitio https://www.saucedemo.com, incluyendo inicio de sesión, validación de elementos en la página de inventario y la interacción con el carrito de compras utilizando Python, Selenium WebDriver y Pytest.
+## Proposito del proyecto
+Este proyecto tiene como objetivo automatizar pruebas de UI y de API para el sitio **SauceDemo**, aplicando practicas como Page Object Model (POM), manejo de datos externos, generacion de reportes HTML, logging y captura automatica de pantalla.
 
-Funcionalidades Automatizadas:
+## Tecnologias utilizadas
+- Python 3.x
+- Pytest
+- Selenium WebDriver
+- Logging
+- Faker
+- CSV / JSON
+- Request
 
-* Login Automático con credenciales válidas.
-* Validación de acceso a la página de inventario.
-* Verificación de productos visibles y título de página.
-* Agregar un producto al carrito y validar el contador.
-* Navegar al carrito y comprobar el producto agregado.
+## Reportes y Logs
 
-Tecnologías Utilizadas:
+El proyecto genera tres tipos principales de resultados durante la ejecucion de las prubas: **reporte HTML**, **capturas de pantalla**, **archivo de log**
 
-* Python: Lenguaje principal.
-* Selenium WebDriver: Automatización del navegador.
-* Pytest: Framework de testing.
-* WebDriver Manager: Manejo automático del driver.
-* Git & GitHub: Control de versiones y repositorio.
-* Pytest-HTML: Generación de reportes HTML.
+### Reporte HTML
+Se genera un reporte HTML detallado con el nombre de ```report.hmtl``` en la **carpeta raiz** del proyecto
 
-Estructura del proyecto:
+### Logs de ejecución
+Tambien se genera un log con informacion detallada de toda la ejecución de las pruebas en la siguiente ubicacion: ```logs/app.log```
 
-preentrega-lucas-lento/
-│
-├── tests/
-│   └── test_login.py
-│   └── test_inventory.py
-│
-├── utils.py #Funciones auxiliares y setup
-│
-├── report.html  #Reporte generado por pytest
-│
-├── assets/
-│   └── style.css
-│
-├── conftest.py
-│
-├── run_test.py #Argumentos para ejecutar pruebas: archivos + reporte HTML
-│
-├── README.md
+### Capturas de pantalla
 
-Instalar dependencias:
+Se realizan capturas de pantalla por cada test que haya fallado y se encuentran en la siguiente ubicacion: ```reports/screenshots/```
 
-* pip install selenium
-* pip install pytest
-* pip install webdriver-manager
-* pip install pytest-html
+## Ejuctar todas las pruebas
+Para iniciar la ejecucion de las pruebas debes ejecutar la siguiente linea:
 
-Ejecutar todos los tests con reporte HTML:
+```bash
+python -m run_test.py
+```
 
-* pytest -v --html=reports/report.html --self-contained-html
+## ¿Como interpretar los reportes?
+- Al ejecutar `run_test.py`, se genera un archivo HTML en la carpeta raiz.
+- El reporte incluye:
+    - Lista completa de test ejecutados
+    - El estado de cada prueba
+    - La duracion de cada test
+    - Las capturas de pantalla para pruebas fallidas
 
-Ejecutar un test específico:
+## Pruebas incluidas
+- Login exitoso y fallido
+- Login exitoso y fallido usando faker
+- Comportamiento de la pagina de inventario
+- Comportamiento de la pagina del carrito
+- API (Reqres): GET users, POST create user, DELETE user, validaciones de codigos HTTP, validaciones de estructura JSON
 
-* pytest tests/test_inventory.py -v
+## Manejo de datos de prueba
+- En la carpeta `datos` se incluyen archivos como:
+    - `data_login.csv` -> datos de usuarios validos o invalidos
+    - `productos.json` -> datos de productos para validacion
 
-Reporte de Resultados:
+### Conclusion
+Este proyecto ofrece una estructura organizada y escalable para automatizar pruebas de API utilizando Python y Pytest. Incluye un flujo simple de ejeucion mediante `run_test.py`, generacion automatica de reporte HTML facilitando el analisis de las pruebas.
 
-Al finalizar la ejecución, se genera un reporte HTML con el detalle de:
-* Casos ejecutados.
-* Resultados (passed/failed).
-* Tiempos de ejecución.
-* Capturas en caso de error (si corresponde).
-
-Objetivo del Proyecto:
-
-El propósito de esta automatización es:
-* Aplicar buenas prácticas en Selenium WebDriver.
-* Utilizar Pytest con una estructura modular.
-* Validar el comportamiento del sitio web desde la perspectiva del usuario.
-* Preparar el entorno para futuras automatizaciones avanzadas.
-
-Próximos pasos (Entrega Final):
-
-* Implementar Page Object Model (POM).
-* Agregar manejo de logs y screenshots automáticas.
-* Incorporar validaciones más avanzadas y flujos completos de compra.
+La arquitectura del proyecto esta pensada para agregar nuevos casos de prueba y configuraciones sin modificar el nucleo del proyecto, manteniendo buenas practicas y permitiendo su escalabilidad en el tiempo.
 
 Autor:
     Lucas Lento - Proyecto realizado para la materia Automatización QA
